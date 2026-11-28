@@ -1,2 +1,2 @@
-# raycaster
-here's a raycaster I have donne in school at the university of sherbrooke
+# raytracer
+here's a raytracer I have done in school at the university of sherbrooke
